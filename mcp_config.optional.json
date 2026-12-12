@@ -1,0 +1,13 @@
+{
+  "_comment": "Optional browser QA MCP servers for MyDev Test. Core Stage 4 workflow is 100% Zero-MCP (works with local test runners & Antigravity built-in browser subagent). For full Explore & Crystallize web QA in Claude Code/Antigravity, copy these blocks into ~/.gemini/config/mcp_config.json or your Claude Code MCP config.",
+  "mcpServers": {
+    "mydev-playwright": {
+      "command": "npx",
+      "args": ["-y", "@playwright/mcp@latest"]
+    },
+    "mydev-chrome-devtools": {
+      "command": "npx",
+      "args": ["-y", "chrome-devtools-mcp@latest"]
+    }
+  }
+}

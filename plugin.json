@@ -1,0 +1,20 @@
+{
+  "name": "mydev-test",
+  "displayName": "MyDev Test",
+  "version": "1.0.0",
+  "description": "Stage 4 of MyDev Studio: Spec-First Risk-Driven QA Matrix, Explore & Crystallize E2E (Playwright/Chrome DevTools MCP), API/Contract Integration QA, Shift-Left OWASP Security & Secret Probing, WCAG AA Accessibility Audit, Flake Triage, and Release Readiness Gate — saving all QA evidence to docs/04-test/<slug>/.",
+  "author": {
+    "name": "MyDev Studio",
+    "url": "https://github.com/mydev-studio"
+  },
+  "homepage": "https://github.com/mydev-studio/mydev-test",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mydev-studio/mydev-test.git"
+  },
+  "suggestedPrompts": [
+    "Lanjutkan dari docs/03-build/<slug>/ untuk membuat TEST_PLAN.md spec-first, jalankan Explore & Crystallize E2E, security/a11y probe, dan terbitkan QA_REPORT.md + HANDOFF.md di docs/04-test/<slug>/",
+    "Jelajahi alur kritis aplikasi web ini di localhost/staging (tangkap console error & network 4xx/5xx) lalu kristalkan menjadi Playwright E2E test yang tahan flaky",
+    "Jalankan audit keamanan V1 (secret scan, dependency audit, runtime IDOR/auth/webhook probe) dan WCAG AA accessibility sebelum deploy"
+  ]
+}

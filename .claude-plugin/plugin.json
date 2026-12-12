@@ -1,0 +1,24 @@
+{
+  "name": "mydev-test",
+  "description": "Stage 4 of MyDev Studio: Spec-First QA Matrix, Explore & Crystallize E2E (Playwright/Chrome DevTools MCP), Contract Integration QA, OWASP Security Probe, WCAG AA Audit, Flake Triage, and Release Readiness Gate.",
+  "version": "1.0.0",
+  "author": {
+    "name": "MyDev Studio",
+    "url": "https://github.com/mydev-studio"
+  },
+  "license": "MIT",
+  "keywords": [
+    "mydev-studio",
+    "solo-developer",
+    "qa",
+    "e2e-testing",
+    "playwright-mcp",
+    "chrome-devtools-mcp",
+    "security-audit",
+    "accessibility",
+    "wcag",
+    "release-gate"
+  ],
+  "skills": "./skills/",
+  "agents": "./agents/"
+}
