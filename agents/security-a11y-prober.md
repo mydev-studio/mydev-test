@@ -7,13 +7,13 @@ description: >-
   webhook HMAC), and automated WCAG AA accessibility + 375px mobile checks.
 subagent: true
 mainAgent: false
+inheritMcp: true
 tools:
   - send_message
   - read_file
   - write_file
   - edit_file
   - run_command
-  - call_mcp_tool
 ---
 
 # Security & A11y Prober (`security-a11y-prober`)

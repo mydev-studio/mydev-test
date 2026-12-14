@@ -8,13 +8,13 @@ description: >-
   triages/fixes flakes.
 subagent: true
 mainAgent: false
+inheritMcp: true
 tools:
   - send_message
   - read_file
   - write_file
   - edit_file
   - run_command
-  - call_mcp_tool
 ---
 
 # E2E Explorer & Automator (`e2e-explorer-automator`)
