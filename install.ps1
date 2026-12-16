@@ -17,14 +17,14 @@
     $PluginName = "mydev-test"
 
     if ($Help) {
-        Write-Host "MyDev Test — Universal Installer (Windows PowerShell)" -ForegroundColor Cyan
+        Write-Host "MyDev Test - Universal Installer (Windows PowerShell)" -ForegroundColor Cyan
         Write-Host "Usage: irm https://raw.githubusercontent.com/mydev-studio/mydev-test/main/install.ps1 | iex"
         return
     }
 
     try { Clear-Host } catch {}
     Write-Host "============================================================" -ForegroundColor Cyan
-    Write-Host "            MyDev Test — Universal Installer" -ForegroundColor Cyan
+    Write-Host "            MyDev Test - Universal Installer" -ForegroundColor Cyan
     Write-Host "                  Part of MyDev Studio" -ForegroundColor Cyan
     Write-Host "============================================================" -ForegroundColor Cyan
     Write-Host "Stage 4: Targeted QA, Explore & Crystallize E2E, Security & WCAG AA.`n" -ForegroundColor Gray
